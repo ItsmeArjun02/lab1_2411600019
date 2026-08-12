@@ -1,0 +1,148 @@
+/* Color Scheme
+   Primary: #1a5276
+   Secondary: #2980b9
+   Background: #f0f3f5
+   Text: #2c3e50
+   Accent: #e67e22
+   Light Accent: #d4e6f1
+*/
+
+/* Basic Page Style */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f3f5;
+    color: #2c3e50;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #1a5276;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Navigation */
+nav {
+    background-color: #2980b9;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Navigation Hover Effect */
+nav a:hover {
+    background-color: #e67e22;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #2980b9;
+}
+
+/* Headings */
+h2 {
+    color: #1a5276;
+}
+
+h3 {
+    color: #2980b9;
+}
+
+/* Skills */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+article {
+    background-color: #d4e6f1;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #2980b9;
+}
+
+/* Aside */
+aside {
+    max-width: 950px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #d4e6f1;
+    border: 2px solid #2980b9;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #1a5276;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Custom Class 1 */
+.intro-card {
+    border-top: 5px solid #e67e22;
+}
+
+/* Custom Class 2 */
+.contact-card {
+    text-align: center;
+    border-left-color: #e67e22;
+}
+
+/* Custom Class 3 */
+.button {
+    background-color: #e67e22;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Button Hover */
+.button:hover {
+    background-color: #2980b9;
+}
