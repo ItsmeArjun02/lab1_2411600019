@@ -1,0 +1,40 @@
+:root {
+    --theme-primary: #0d5c3e;
+    --theme-secondary: #1a936f;
+    --theme-background: #f0f7f4;
+    --theme-text: #1a2e24;
+    --theme-accent: #f3a712;
+    --theme-light: #d4ece4;
+}
+
+body {
+    background-color: var(--theme-background);
+    color: var(--theme-text);
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(
+        135deg,
+        var(--theme-primary),
+        var(--theme-secondary)
+    );
+    color: white;
+    padding: 25px;
+}
+
+.btn-primary {
+    background-color: var(--theme-primary);
+    border-color: var(--theme-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--theme-secondary);
+    border-color: var(--theme-secondary);
+}
