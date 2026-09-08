@@ -1,0 +1,168 @@
+:root {
+    --theme-primary: #0d5c3e;
+    --theme-secondary: #1a936f;
+    --theme-background: #f0f7f4;
+    --theme-text: #1a2e24;
+    --theme-accent: #f3a712;
+    --theme-light: #d4ece4;
+}
+
+body {
+    background-color: var(--theme-background);
+    color: var(--theme-text);
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(
+        135deg,
+        var(--theme-primary),
+        var(--theme-secondary)
+    );
+    color: white;
+    padding: 25px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: var(--theme-primary);
+    border-color: var(--theme-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--theme-secondary);
+    border-color: var(--theme-secondary);
+}
+
+
+/* =========================================
+   LAB 4 - INTERACTIVE DASHBOARD STYLES
+   ========================================= */
+
+/* Dashboard controls */
+#searchInput,
+#courseFilter,
+#statusFilter {
+    min-height: 44px;
+}
+
+/* Export button */
+#exportBtn {
+    min-height: 44px;
+    font-weight: 600;
+}
+
+/* Assignment alert */
+#assignmentAlert {
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* Chart containers */
+#gradeChart,
+#assignmentChart,
+#courseAssignmentChart {
+    width: 100% !important;
+    max-height: 350px;
+}
+
+/* Assignment table */
+#assignmentTableBody tr {
+    transition: background-color 0.2s ease;
+}
+
+#assignmentTableBody tr:hover {
+    background-color: #f1f5f3;
+}
+
+/* Real-time notification */
+#updateNotification {
+    position: fixed;
+    top: 90px;
+    right: 20px;
+    z-index: 9999;
+
+    min-width: 280px;
+    max-width: 400px;
+
+    display: none;
+
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Tablet */
+@media (max-width: 991px) {
+
+#gradeChart,
+#assignmentChart,
+#courseAssignmentChart {
+    max-height: 300px;
+}
+
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    main {
+        padding: 15px !important;
+    }
+
+    #greeting {
+        font-size: 30px;
+    }
+
+    .card-header h5 {
+        font-size: 18px;
+    }
+
+    #searchInput,
+    #courseFilter,
+    #statusFilter,
+    #exportBtn {
+        width: 100%;
+    }
+
+#gradeChart,
+#assignmentChart,
+#courseAssignmentChart {
+    max-height: 260px;
+}
+
+    #updateNotification {
+        top: 75px;
+        left: 15px;
+        right: 15px;
+
+        min-width: auto;
+        max-width: none;
+    }
+
+}
+
+
+/* Small mobile */
+@media (max-width: 480px) {
+
+    #greeting {
+        font-size: 26px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    #assignmentAlert {
+        font-size: 14px;
+    }
+
+}
